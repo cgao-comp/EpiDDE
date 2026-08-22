@@ -1,0 +1,13 @@
+name: ml
+channels:
+  - pytorch
+  - nvidia
+  - defaults
+dependencies:
+  - python=3.10
+  - numpy=2.2
+  - matplotlib
+  - jupyterlab
+  - pytest
+  - pytorch=2.5
+  - pytorch-cuda=12.4
